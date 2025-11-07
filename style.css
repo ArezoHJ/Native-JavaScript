@@ -6,7 +6,7 @@ body {
   margin: 0;
   padding: 0;
   font-size: 17px;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
   line-height: 22px;
   background-color: #f2f2f2;
 }
@@ -18,6 +18,11 @@ a {
 .container {
   width: 1200px;
   margin: auto;
+}
+.container::after {
+  content: "";
+  clear: both;
+  display: table;
 }
 
 .header {
@@ -85,4 +90,65 @@ a {
   padding: 15px;
   font-size: 14px;
   font-weight: bold;
+}
+
+.content {
+  padding: 15px;
+  border: 2px solid gray;
+}
+.content::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+.col {
+  float: left;
+  padding: 0 15px 0 15px;
+}
+.col-left {
+  width: 100%;
+  background-color: white;
+  float: left;
+}
+
+
+.post-item {
+  padding: 15px;
+  background-color: white;
+}
+.post-item__header {
+  text-align: center;
+  margin-bottom: 15px;
+}
+.post-item__header h2 {
+  text-transform: uppercase;
+  font-size: 19px;
+  margin: 10px 0;
+}
+
+.post-item__header p {
+  margin: 0;
+}
+
+.post-item__content img {
+  width: 100%;
+  display: flex;
 }/*# sourceMappingURL=style.css.map */
+
+.gallery img {
+  width: 100%;
+  height: auto;
+  margin: 0;
+  border-radius: 8px;
+  transition: transform 0.2s;
+}
+
+.gallery img:hover {
+  transform: scale(1.1);
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}

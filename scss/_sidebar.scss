@@ -1,0 +1,116 @@
+.sidebar{
+    margin-top: 20px;
+
+    h3{
+        background-color: black;
+        color: white;
+        margin: 0;
+        padding: 20px 0 20px 10px;
+    }
+
+    &-1{
+        img{
+            width: 100%;
+            display: block;
+        }
+    }
+    &-text{
+        background-color: black;
+        color: white;
+        font-size: 10px;
+        padding: 10px;
+        h3,p{
+            margin: 0;  
+        }
+    }
+}
+   
+    .popular-ports{
+       
+        ul{
+            padding: 0;
+            margin: 0;
+            &::after{
+                content: "";
+                clear: both;
+                display: table;
+            }
+           
+            li{
+                float: left;
+                width: 100%;
+                border-bottom: 1px solid black;
+                padding: 0;
+                margin: 0;
+                list-style: none;
+                background-color: white;
+                &:hover{
+                    background-color: rgba(0,0,0,0.1);
+                }
+               
+                img{
+                    width: 50px;
+                    float: left;
+                    padding: 5px;
+                    margin-top: 8px;
+                }
+                p{
+                    margin-left: 58px;
+                    font-size: 14px;   
+                }
+            }
+        }
+    }
+    .sidebar-3{
+        background-color: white;
+        &::after{
+            content: "";
+            clear: both;
+            display: table;
+        }
+    }
+   
+     .AD{
+        background-color: rgba(0,0,0,0.1);
+        text-align: center;
+        padding: 30px 0;
+        margin: 10px;
+        }
+
+
+    .sidebar-4{
+
+        .span{
+            background-color: white;
+            padding: 10px;
+            span{
+                font-size: 8px;
+                background-color: rgba(0,0,0,0.1);
+                padding: 4px;
+            }
+
+        }
+    }
+    
+    .sidebar-5{
+        &-img{
+            background-color: white;
+           img{
+               width: 50%;
+               float: left;
+               padding: 10px;
+           }
+           &::after{
+            content: "";
+            clear: both;
+            display: table;
+          }
+  
+        }
+    }
+
+    .sidebar-6{
+      
+    }
+    
+   

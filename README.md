@@ -1,10 +1,5 @@
-# junior front end development project-html-css
+# junior front end development project
 
-Developers:
-Mehrad Sehat
-Mohammad Hossein Kerdegari
-Sama Yajam
-Niloufar
-Tina Shirvani
-Arash Ghafouri
-Fatemeh mehri
+Developer:
+Arezo Hazara Jafari
+

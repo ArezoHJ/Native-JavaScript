@@ -1,0 +1,23 @@
+.post-item{
+    padding: 15px;
+    background-color: white;
+    &__header{
+        text-align: center;
+        margin-bottom: variable.$base-margin;
+        h2{
+            text-transform: uppercase;
+            font-size: 19px;
+            margin: 10px 0;
+        }
+        p{
+            margin: 0;
+        }
+    }
+    &__content{
+        img{
+            width: 100%;
+            display: block;
+        }
+    }
+}
+

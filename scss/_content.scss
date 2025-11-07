@@ -1,0 +1,23 @@
+.content{
+    padding: variable.$base-margin;
+    border: 2px solid gray;
+    &::after{
+        content: "";
+        clear: both;
+        display: table;
+    }
+}
+
+.col{
+    float: left;
+    padding:0 15px 0 15px;
+    &-left{
+        width: 70%;
+        background-color: white;
+        float: left;
+    }
+    &-right{
+        width: 30%;
+        float: right;
+    }
+}
